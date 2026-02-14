@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progetti - TECOS SRL | Realizzazioni a Milano e Lombardia</title>
+  <meta name="description" content="Scopri i progetti realizzati da TECOS SRL: ristrutturazioni, restauri e nuove costruzioni a Milano e in tutta Italia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+  <!-- Noise Overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Background Orbs -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <svg width="42" height="42" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="112" height="112" rx="20" stroke="url(#logo-grad2)" stroke-width="4" fill="rgba(0,180,216,0.08)"/>
+          <text x="60" y="72" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="36" fill="url(#logo-grad2)">T</text>
+          <defs>
+            <linearGradient id="logo-grad2" x1="0" y1="0" x2="120" y2="120">
+              <stop offset="0%" stop-color="#00b4d8"/>
+              <stop offset="100%" stop-color="#90e0ef"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        TECOS
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="progetti.html" class="nav-link active">Progetti</a>
+        <a href="servizi.html" class="nav-link">Servizi</a>
+        <a href="mailto:info@tecos-srl.com" class="nav-cta">Contattaci</a>
+      </div>
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <div class="section-label" style="position:relative;">Realizzazioni</div>
+      <h1 style="position:relative;">I Nostri Progetti</h1>
+      <p style="position:relative;">Oltre 30 progetti completati tra Milano, Lombardia e tutta Italia. Ogni intervento rappresenta il nostro impegno per l'eccellenza.</p>
+    </div>
+  </section>
+
+  <!-- Projects Filter & Grid -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter -->
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">Tutti</button>
+        <button class="filter-btn" data-filter="residenziale">Residenziale</button>
+        <button class="filter-btn" data-filter="commerciale">Commerciale</button>
+        <button class="filter-btn" data-filter="restauro">Restauro</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-masonry stagger-children">
+
+        <!-- Project 1 - Large -->
+        <div class="glass-card project-detail-card" data-category="residenziale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(12, 68, 102, 0.9), rgba(0, 180, 216, 0.4)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Residenziale</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Piazza della Repubblica</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Ristrutturazione completa di un edificio residenziale nel cuore di Milano. Intervento su strutture, facciate e impianti con soluzioni innovative per l'efficienza energetica.</p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-detail-card" data-category="restauro" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(0, 180, 216, 0.4), rgba(26, 107, 154, 0.8)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Restauro</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Largo Schuster</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Restauro conservativo delle facciate storiche con tecniche tradizionali e materiali di pregio. Recupero architettonico nel rispetto del contesto storico.</p>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-detail-card" data-category="commerciale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(26, 107, 154, 0.7), rgba(12, 68, 102, 0.9)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Commerciale</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Via Larga - Copertura</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Rifacimento completo della copertura con isolamento termico e impermeabilizzazione. Intervento di riqualificazione energetica dell'edificio.</p>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="glass-card project-detail-card" data-category="restauro" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(12, 68, 102, 0.8), rgba(0, 180, 216, 0.5)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Restauro</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Via Larga - Facciata</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Restauro e ripristino della facciata storica con tecniche di consolidamento strutturale e finiture architettoniche di pregio.</p>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="glass-card project-detail-card" data-category="residenziale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(0, 180, 216, 0.3), rgba(12, 68, 102, 0.9)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Residenziale</span>
+              <span class="tag">Genova</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Santa Margherita Ligure</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Nuova costruzione residenziale in contesto paesaggistico di pregio. Progettazione integrata con attenzione alla sostenibilità ambientale.</p>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="glass-card project-detail-card" data-category="residenziale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(26, 107, 154, 0.6), rgba(0, 180, 216, 0.4)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Residenziale</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Via San Carlo</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Ristrutturazione integrale di appartamento di prestigio nel centro storico. Finiture di lusso e impiantistica all'avanguardia.</p>
+          </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="glass-card project-detail-card" data-category="commerciale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(12, 68, 102, 0.7), rgba(26, 107, 154, 0.6)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Commerciale</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Via Cadorna</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Riqualificazione di edificio commerciale con adeguamento impiantistico e miglioramento delle prestazioni energetiche.</p>
+          </div>
+        </div>
+
+        <!-- Project 8 -->
+        <div class="glass-card project-detail-card" data-category="residenziale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(0, 180, 216, 0.5), rgba(12, 68, 102, 0.7)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Residenziale</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Via Ripamonti</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Ristrutturazione completa con opere strutturali, consolidamento e rinnovo degli spazi abitativi. Design contemporaneo.</p>
+          </div>
+        </div>
+
+        <!-- Project 9 -->
+        <div class="glass-card project-detail-card" data-category="restauro" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(26, 107, 154, 0.8), rgba(0, 180, 216, 0.3)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Restauro</span>
+              <span class="tag">Milano</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Piazza Castello</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Restauro di edificio storico nelle vicinanze del Castello Sforzesco. Intervento di recupero architettonico con materiali nobili.</p>
+          </div>
+        </div>
+
+        <!-- Project 10 -->
+        <div class="glass-card project-detail-card" data-category="commerciale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(12, 68, 102, 0.6), rgba(0, 180, 216, 0.6)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Commerciale</span>
+              <span class="tag">Lodi</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Palacastellotti Lodi</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Intervento di riqualificazione di struttura sportiva e commerciale. Opere strutturali e impiantistiche per il rinnovamento completo.</p>
+          </div>
+        </div>
+
+        <!-- Project 11 -->
+        <div class="glass-card project-detail-card" data-category="residenziale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(0, 180, 216, 0.4), rgba(26, 107, 154, 0.7)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Residenziale</span>
+              <span class="tag">Lecco</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Calolziocorte Lecco</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Costruzione residenziale in provincia di Lecco. Progetto chiavi in mano con attenzione all'efficienza energetica e comfort abitativo.</p>
+          </div>
+        </div>
+
+        <!-- Project 12 -->
+        <div class="glass-card project-detail-card" data-category="residenziale" style="padding:0; overflow:hidden;">
+          <div style="width:100%; height:100%; min-height:280px; background: linear-gradient(135deg, rgba(12, 68, 102, 0.9), rgba(0, 180, 216, 0.3)); display:flex; flex-direction:column; justify-content:flex-end; padding:32px;">
+            <div class="project-tags" style="margin-bottom: 12px;">
+              <span class="tag">Residenziale</span>
+              <span class="tag">Sardegna</span>
+            </div>
+            <h3 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">Sardegna</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">Progetto residenziale esclusivo in Sardegna. Nuova costruzione con integrazione paesaggistica e materiali locali di pregio.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box glass-strong liquid-border reveal">
+        <h2>Vuoi Realizzare il Tuo Progetto?</h2>
+        <p>Contattaci per discutere delle tue esigenze. Il nostro team è pronto ad assisterti.</p>
+        <a href="mailto:info@tecos-srl.com" class="btn btn-primary">
+          Contattaci Ora
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <svg width="36" height="36" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="112" height="112" rx="20" stroke="url(#logo-grad-f2)" stroke-width="4" fill="rgba(0,180,216,0.08)"/>
+              <text x="60" y="72" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="36" fill="url(#logo-grad-f2)">T</text>
+              <defs>
+                <linearGradient id="logo-grad-f2" x1="0" y1="0" x2="120" y2="120">
+                  <stop offset="0%" stop-color="#00b4d8"/>
+                  <stop offset="100%" stop-color="#90e0ef"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            TECOS
+          </a>
+          <p>Impresa di costruzioni dinamica specializzata in nuove costruzioni, ristrutturazioni e restauri. Milano.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigazione</h4>
+          <a href="index.html">Home</a>
+          <a href="progetti.html">Progetti</a>
+          <a href="servizi.html">Servizi</a>
+        </div>
+        <div class="footer-col">
+          <h4>Servizi</h4>
+          <a href="servizi.html">Progettazione</a>
+          <a href="servizi.html">Costruzione</a>
+          <a href="servizi.html">Restauro</a>
+          <a href="servizi.html">Direzione Lavori</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contatti</h4>
+          <a href="mailto:info@tecos-srl.com">info@tecos-srl.com</a>
+          <a href="tel:+390222179906">02 22179906</a>
+          <a href="https://www.instagram.com/tecos_srl" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TECOS SRL - P.IVA 10825090961 - Tutti i diritti riservati</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/tecos_srl" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="mailto:info@tecos-srl.com" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="tel:+390222179906" aria-label="Telefono">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
